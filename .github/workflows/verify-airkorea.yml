@@ -1,0 +1,41 @@
+name: Verify AirKorea Secret and API
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/verify-airkorea.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Verify secret exists and test one region
+        env:
+          AIRKOREA_API_KEY: ${{ secrets.AIRKOREA_API_KEY }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,sys
+          from src.client import AirKoreaClient
+          key=os.environ.get("AIRKOREA_API_KEY","").strip()
+          if not key:
+              print("SECRET_CHECK: MISSING (AIRKOREA_API_KEY was not available)")
+              sys.exit(1)
+          print("SECRET_CHECK: PRESENT (value is intentionally hidden)")
+          try:
+              records=AirKoreaClient(key,budget=3,delay=0).fetch_region("서울")
+              if not records:
+                  raise RuntimeError("empty records")
+              print("API_CHECK: SUCCESS; Seoul stations:",len(records))
+          except Exception as err:
+              print("API_CHECK: FAILED; error type:",type(err).__name__)
+              sys.exit(2)
+          PY
