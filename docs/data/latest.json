@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "status": "waiting_for_first_collection",
+  "source": {
+    "provider": "한국환경공단 에어코리아",
+    "url": "https://www.data.go.kr/data/15073861/openapi.do"
+  },
+  "regions": [],
+  "stations": [],
+  "summary": {},
+  "health": {
+    "complete": false,
+    "failed_regions": []
+  }
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071528">
+  <meta name="description" content="Air Quality Atlas: 한국환경공단 에어코리아 OpenAPI 전국 17개 시도 및 강원·춘천 대기질 자동분석">
+  <title>Air Quality Atlas | 전국 대기질 분석</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="대시보드 내비게이션">
+    <a class="brand" href="#overview">
+      <span class="brand-icon">≋</span>
+      <span><small>ENVIRONMENT DATA SYSTEM</small><strong>AIR QUALITY<br><em>ATLAS.</em></strong></span>
+    </a>
+    <div class="sidebar-label">EXPLORE / 01</div>
+    <nav class="side-nav">
+      <a class="nav-item active" href="#overview"><span>◫</span> Overview <small>01</small></a>
+      <a class="nav-item" href="#regions"><span>⊞</span> Regional Analysis <small>02</small></a>
+      <a class="nav-item" href="#trends"><span>⌁</span> Time Series <small>03</small></a>
+      <a class="nav-item" href="#gangwon"><span>⌖</span> Gangwon & Chuncheon <small>04</small></a>
+    </nav>
+    <div class="sidebar-label more">REFERENCE / 02</div>
+    <nav class="side-nav">
+      <a class="nav-item" href="#methodology"><span>◇</span> Methodology</a>
+      <a class="nav-item" href="https://www.data.go.kr/data/15073861/openapi.do" rel="noopener noreferrer" target="_blank"><span>↗</span> Data Source</a>
+    </nav>
+    <div class="sidebar-bottom"><span class="pulse"></span> OPEN DATA · AUTO COLLECTION
+      <small>AirKorea × GitHub Actions</small>
+    </div>
+  </aside>
+  <div id="backdrop" class="backdrop" hidden></div>
+  <div class="main-shell">
+    <header class="topbar">
+      <button type="button" id="menu-button" class="menu-button" aria-expanded="false" aria-label="메뉴 열기">☰</button>
+      <span class="breadcrumb">PUBLIC DATA / <strong>ENVIRONMENTAL INTELLIGENCE</strong></span>
+      <span class="meta-top"><span class="status-dot"></span><span id="top-status">WAITING FOR DATA</span><span id="top-date">—</span></span>
+    </header>
+    <main>
+      <section class="hero section-width" id="overview">
+        <div class="hero-copy">
+          <p class="eyebrow">✳ SOUTH KOREA / AIR QUALITY OBSERVATIONS</p>
+          <h1>공기의 흐름을,<br><span>데이터로 읽다.</span></h1>
+          <p class="subline">전국 17개 시도 측정소의 관측값을 수집해 지역별 차이와 시간의 흐름을 살펴봅니다. 최신 관측값의 시간과 신뢰성, 수집 범위를 함께 공개합니다.</p>
+          <div class="buttons"><a href="#regions" class="btn-main">지역별 분석 보기 ↗</a><a href="#methodology" class="btn-secondary">데이터 기준 확인 →</a></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb"></div><div class="ring ring-one"></div><div class="ring ring-two"></div><div class="ring ring-three"></div>
+          <div class="art-label"><span>ATMOSPHERE / SERIES 01</span><span>OBSERVE THE INVISIBLE</span></div>
+        </div>
+      </section>
+      <div class="section-width content">
+        <div id="data-warning" class="notice" role="status">첫 수집 전입니다. GitHub Actions에서 수집을 실행하면 실제 측정값이 표시됩니다.</div>
+        <section class="section" aria-labelledby="summary-title">
+          <div class="section-heading"><div><div class="eyebrow">01 / CURRENT OBSERVATIONS</div><h2 id="summary-title">대기질 현황 <span>Snapshot</span></h2></div><div class="last-updated" id="freshness-label">최종 수집 전</div></div>
+          <div class="kpi-grid">
+            <article class="kpi"><p>초미세먼지 <span>PM2.5</span></p><div><strong id="kpi-pm25">—</strong><small>㎍/㎥</small></div><footer>유효 측정소의 산술평균</footer></article>
+            <article class="kpi"><p>미세먼지 <span>PM10</span></p><div><strong id="kpi-pm10">—</strong><small>㎍/㎥</small></div><footer>유효 측정소의 산술평균</footer></article>
+            <article class="kpi"><p>오존 <span>O₃</span></p><div><strong id="kpi-o3">—</strong><small>ppm</small></div><footer>유효 측정소의 산술평균</footer></article>
+            <article class="kpi"><p>측정소 <span>STATIONS</span></p><div><strong id="kpi-stations">—</strong><small>곳</small></div><footer id="kpi-coverage">수집 시도: 0 / 17</footer></article>
+          </div>
+        </section>
+        <section class="section" id="regions" aria-labelledby="regions-title">
+          <div class="section-heading"><div><div class="eyebrow">02 / REGIONAL COMPARISON</div><h2 id="regions-title">시도별 비교 <span>Regions</span></h2><p class="subheading">지역을 선택하면 관측소 상세정보도 함께 필터링됩니다.</p></div>
+            <div class="tabs" aria-label="비교 항목"><button class="metric-tab active" data-metric="pm25_mean" aria-pressed="true">PM2.5</button><button class="metric-tab" data-metric="pm10_mean" aria-pressed="false">PM10</button><button class="metric-tab" data-metric="o3_mean" aria-pressed="false">O₃</button></div>
+          </div>
+          <div class="analysis-grid">
+            <article class="panel"><header class="panel-heading"><h3>17개 시도 위치 도식</h3><small>지역을 선택하세요</small></header><p class="hint">실제 행정경계가 아닌 간략 위치 도식입니다.</p><div id="region-map" class="region-map" aria-label="시도별 위치 선택" role="group"></div></article>
+            <article class="panel"><header class="panel-heading"><h3>측정소 평균 비교</h3><small id="chart-unit">PM2.5 · ㎍/㎥</small></header><div id="region-bars" class="region-bars"><p class="empty">첫 수집 후 그래프를 표시합니다.</p></div><p class="footnote">지역별·전국 평균은 관측 가능한 측정소의 단순 산술평균이며 인구 가중 지표가 아닙니다.</p></article>
+          </div>
+          <article class="panel station-panel"><header class="panel-heading"><h3>관측소 상세 정보</h3><div class="toolbar"><label for="region-filter">지역</label><select id="region-filter"><option>전체</option></select><label for="station-search">검색</label><input id="station-search" type="search" placeholder="측정소명 검색"></div></header>
+            <div class="scroll-table"><table><thead><tr><th>시도</th><th>측정소</th><th>측정시간</th><th>PM2.5</th><th>PM10</th><th>O₃</th><th>상태</th></tr></thead><tbody id="station-rows"><tr><td colspan="7" class="empty">자료가 없습니다.</td></tr></tbody></table></div><p id="table-count" class="footnote">0개 관측소</p>
+          </article>
+        </section>
+        <section class="section" id="trends" aria-labelledby="trends-title"><div class="section-heading"><div><div class="eyebrow">03 / TIME SERIES</div><h2 id="trends-title">시간에 따른 변화 <span>Trend</span></h2><p class="subheading">수집 시작 이후 최대 60일. 과거 데이터를 임의 생성하지 않습니다.</p></div><div class="toolbar"><label for="trend-region">지역</label><select id="trend-region"></select></div></div>
+          <div class="panel"><header class="panel-heading"><h3>PM2.5 · PM10 수집 이후 추이</h3><small>㎍/㎥</small></header><div id="trend-chart" class="trend-chart"><p class="empty">2회 이상 수집 후 그래프가 표시됩니다.</p></div><div class="legend"><span><i class="line-sample cyan"></i> PM2.5</span><span><i class="line-sample blue"></i> PM10</span></div></div>
+        </section>
+        <section class="section" id="gangwon" aria-labelledby="gangwon-title"><div class="section-heading"><div><div class="eyebrow">04 / LOCAL FOCUS</div><h2 id="gangwon-title">강원 · 춘천 <span>Local</span></h2><p class="subheading">강원지역과 춘천 후보 측정소를 상세히 살펴봅니다.</p></div></div>
+          <div class="local-grid"><article class="panel local-summary"><div class="eyebrow">GANGWON / REGIONAL OVERVIEW</div><h3>강원특별자치도</h3><div class="local-stats"><div><span>PM2.5</span><strong id="gangwon-pm25">—</strong><small>㎍/㎥</small></div><div><span>PM10</span><strong id="gangwon-pm10">—</strong><small>㎍/㎥</small></div></div><p id="gangwon-info" class="footnote">첫 수집 대기 중</p></article>
+            <article class="panel"><header class="panel-heading"><h3>춘천 관측 지점</h3><small>최신 관측값</small></header><div id="chuncheon-list"><p class="empty">수집된 춘천 관측값이 없습니다.</p></div><p class="footnote">중앙로·신사우동·온의동·퇴계동·석사동을 후보로 사용합니다. 실제 측정소 운영 여부는 확인이 필요합니다.</p></article>
+          </div>
+        </section>
+        <section class="section" id="methodology" aria-labelledby="methods-title"><div class="section-heading"><div><div class="eyebrow">05 / METHODOLOGY</div><h2 id="methods-title">데이터의 읽는 법 <span>Methods</span></h2></div></div>
+          <div class="method-grid"><article class="panel"><div class="eyebrow">01 / VALIDATION</div><h3>자료 신뢰</h3><p>측정값이 없거나 6시간 이상 오래된 측정소는 현재 평균에서 제외합니다. 수집 실패 지역은 이전 값과 구분해 표시합니다.</p></article><article class="panel"><div class="eyebrow">02 / AGGREGATION</div><h3>분석 방법</h3><p>PM10·PM2.5는 ㎍/㎥, 오존은 ppm입니다. 시도 및 전국 지표는 유효 측정소의 산술평균으로, 인구·면적 가중치는 적용하지 않았습니다.</p></article><article class="panel"><div class="eyebrow">03 / AUTOMATION</div><h3>갱신</h3><p>GitHub Actions가 2시간마다 공공 OpenAPI를 호출하고 데이터를 갱신합니다. 수집 이후 최대 60일의 이력을 보관합니다.</p></article></div>
+          <div class="provenance"><strong>DATA SOURCE</strong><p>한국환경공단 에어코리아 · 공공데이터포털. 수치와 그래프는 관측소 공개 데이터를 기반으로 한 2차 분석 결과이며, 환경기관의 공식 지역 통계와 다를 수 있습니다. 원본 제공 조건을 확인해 이용해 주세요.</p><a href="https://www.data.go.kr/data/15073861/openapi.do" target="_blank" rel="noopener noreferrer">공식 데이터 API ↗</a></div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer"><span>≋ AIR QUALITY ATLAS</span><span>DATA: AIRKOREA · PUBLIC DATA</span><span>UPDATED BY GITHUB ACTIONS</span></footer>
+  </div>
+</div>
+</body></html>

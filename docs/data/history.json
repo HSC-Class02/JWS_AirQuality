@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "source": "AirKorea 관측값 단순평균",
+  "history_scope": "첫 수집 이후 최대 60일",
+  "series": []
+}
