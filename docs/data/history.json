@@ -4186,6 +4186,142 @@
       "pm10_mean": 29.235,
       "station_count": 34,
       "valid_pm25": 34
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "강원",
+      "pm25_mean": 27.895,
+      "pm10_mean": 40.684,
+      "station_count": 40,
+      "valid_pm25": 38
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "경기",
+      "pm25_mean": 30.841,
+      "pm10_mean": 43.172,
+      "station_count": 127,
+      "valid_pm25": 113
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "경남",
+      "pm25_mean": 15.102,
+      "pm10_mean": 23.857,
+      "station_count": 50,
+      "valid_pm25": 49
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "경북",
+      "pm25_mean": 28.8,
+      "pm10_mean": 40.922,
+      "station_count": 53,
+      "valid_pm25": 50
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "광주",
+      "pm25_mean": 11.615,
+      "pm10_mean": 18.538,
+      "station_count": 13,
+      "valid_pm25": 13
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "대구",
+      "pm25_mean": 23.269,
+      "pm10_mean": 34.846,
+      "station_count": 26,
+      "valid_pm25": 26
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "대전",
+      "pm25_mean": 25.467,
+      "pm10_mean": 38.333,
+      "station_count": 15,
+      "valid_pm25": 15
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "부산",
+      "pm25_mean": 19.314,
+      "pm10_mean": 27.235,
+      "station_count": 36,
+      "valid_pm25": 35
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "서울",
+      "pm25_mean": 32.0,
+      "pm10_mean": 44.821,
+      "station_count": 40,
+      "valid_pm25": 39
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "세종",
+      "pm25_mean": 32.667,
+      "pm10_mean": 79.333,
+      "station_count": 6,
+      "valid_pm25": 6
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "울산",
+      "pm25_mean": 23.957,
+      "pm10_mean": 33.522,
+      "station_count": 24,
+      "valid_pm25": 23
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "인천",
+      "pm25_mean": 28.073,
+      "pm10_mean": 40.805,
+      "station_count": 43,
+      "valid_pm25": 41
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "전남",
+      "pm25_mean": 17.88,
+      "pm10_mean": 26.163,
+      "station_count": 51,
+      "valid_pm25": 50
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "전북",
+      "pm25_mean": 22.244,
+      "pm10_mean": 33.068,
+      "station_count": 48,
+      "valid_pm25": 45
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "제주",
+      "pm25_mean": 16.5,
+      "pm10_mean": 29.571,
+      "station_count": 14,
+      "valid_pm25": 14
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "충남",
+      "pm25_mean": 30.472,
+      "pm10_mean": 48.902,
+      "station_count": 54,
+      "valid_pm25": 53
+    },
+    {
+      "collected_at_kst": "2026-12-18T07:20:50+09:00",
+      "region": "충북",
+      "pm25_mean": 32.765,
+      "pm10_mean": 43.882,
+      "station_count": 34,
+      "valid_pm25": 34
     }
   ]
 }
