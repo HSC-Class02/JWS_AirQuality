@@ -4106,6 +4106,86 @@
       "pm10_mean": 17.469,
       "station_count": 34,
       "valid_pm25": 32
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "경북",
+      "pm25_mean": 18.0,
+      "pm10_mean": 26.588,
+      "station_count": 53,
+      "valid_pm25": 50
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "광주",
+      "pm25_mean": 12.077,
+      "pm10_mean": 19.385,
+      "station_count": 13,
+      "valid_pm25": 13
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "대구",
+      "pm25_mean": 16.154,
+      "pm10_mean": 22.231,
+      "station_count": 26,
+      "valid_pm25": 26
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "대전",
+      "pm25_mean": 14.786,
+      "pm10_mean": 24.2,
+      "station_count": 15,
+      "valid_pm25": 14
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "인천",
+      "pm25_mean": 40.415,
+      "pm10_mean": 54.122,
+      "station_count": 43,
+      "valid_pm25": 41
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "전남",
+      "pm25_mean": 11.16,
+      "pm10_mean": 18.388,
+      "station_count": 51,
+      "valid_pm25": 50
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "전북",
+      "pm25_mean": 15.622,
+      "pm10_mean": 25.667,
+      "station_count": 48,
+      "valid_pm25": 45
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "제주",
+      "pm25_mean": 11.929,
+      "pm10_mean": 23.857,
+      "station_count": 14,
+      "valid_pm25": 14
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "충남",
+      "pm25_mean": 28.058,
+      "pm10_mean": 42.863,
+      "station_count": 54,
+      "valid_pm25": 52
+    },
+    {
+      "collected_at_kst": "2026-12-18T01:45:35+09:00",
+      "region": "충북",
+      "pm25_mean": 20.382,
+      "pm10_mean": 29.235,
+      "station_count": 34,
+      "valid_pm25": 34
     }
   ]
 }
