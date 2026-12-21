@@ -5810,6 +5810,14 @@
       "pm10_mean": 30.7,
       "station_count": 34,
       "valid_pm25": 30
+    },
+    {
+      "collected_at_kst": "2026-12-22T00:54:15+09:00",
+      "region": "인천",
+      "pm25_mean": 45.0,
+      "pm10_mean": 38.0,
+      "station_count": 43,
+      "valid_pm25": 1
     }
   ]
 }
