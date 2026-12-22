@@ -5954,6 +5954,22 @@
       "pm10_mean": 38.515,
       "station_count": 34,
       "valid_pm25": 32
+    },
+    {
+      "collected_at_kst": "2026-12-23T01:00:05+09:00",
+      "region": "경기",
+      "pm25_mean": 29.0,
+      "pm10_mean": 36.0,
+      "station_count": 127,
+      "valid_pm25": 1
+    },
+    {
+      "collected_at_kst": "2026-12-23T01:00:05+09:00",
+      "region": "인천",
+      "pm25_mean": 27.0,
+      "pm10_mean": 39.0,
+      "station_count": 43,
+      "valid_pm25": 1
     }
   ]
 }
